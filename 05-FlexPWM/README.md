@@ -32,6 +32,3 @@ complementary switching across three submodules.
 - Logic analyzer operation
 - Three-phase inverter control fundamentals
 
-## Limitations
-Dead-time measurement is pending.
-Testing was performed without a motor or inverter.
